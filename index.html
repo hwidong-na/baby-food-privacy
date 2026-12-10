@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>아기랑 이유식 개인정보처리방침 · Privacy Policy</title>
+<title>달료 개인정보처리방침 · Privacy Policy — 아기랑 이유식 · 36.5°C</title>
 <style>
   :root {
     --paper: #FFFFFF;
@@ -57,6 +57,7 @@
   table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
   th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
   th { background: var(--sage-wash); color: var(--ink); font-weight: 700; }
+  td code { white-space: nowrap; }
   hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0 28px; }
   .en p, .en li { color: var(--muted); font-size: 14px; }
   footer { color: var(--muted); font-size: 13px; margin-top: 36px; text-align: center; }
@@ -75,60 +76,131 @@
 </head>
 <body>
 <div class="wrap">
-  <div class="kicker">PRIVACY POLICY</div>
-  <h1>아기랑 이유식 개인정보처리방침</h1>
-  <p class="meta">시행일 2026년 12월 5일 · 앱 <code>com.hwidong.babyfood</code> · 버전 1.0.2</p>
+  <div class="kicker">PRIVACY POLICY · 달료</div>
+  <h1>달료 개인정보처리방침</h1>
+  <p class="meta">시행일 2026년 12월 10일 · 적용 앱 <code>아기랑 이유식</code> · <code>36.5°C</code> 및 달료가 배포하는 모든 앱</p>
 
   <div class="card">
     <h2>한 줄 요약</h2>
     <div class="hl">
-      <p><strong>아기랑 이유식은 서버가 없습니다.</strong> 아이 정보와 이유식 기록은 오직 이용자의 기기 안에만 저장되며, 개발자나 제3자에게 전송되지 않습니다. 로그인도, 회원가입도, 광고도, 분석 도구도 없습니다.</p>
+      <p><strong>달료의 앱에는 서버가 없습니다.</strong> 앱에 입력하거나 고른 내용은 오직 이용자의 기기 안에만 저장되며, 개발자나 제3자에게 전송되지 않습니다. 로그인도, 회원가입도, 광고도, 분석 도구도 없습니다.</p>
     </div>
   </div>
 
   <div class="card">
-    <h2>1. 앱이 저장하는 정보</h2>
-    <p>앱은 이용자가 화면에서 직접 입력한 다음 정보를 <strong>기기 안에만</strong> 저장합니다.</p>
+    <h2>1. 이 방침이 적용되는 앱</h2>
     <table>
-      <tr><th>항목</th><th>내용</th><th>필수 여부</th></tr>
-      <tr><td>아이 정보</td><td>아이 이름(별칭), 생년월일</td><td>선택 (이름을 비워 두어도 앱이 동작합니다)</td></tr>
-      <tr><td>식단 설정</td><td>이유식 시기(초기·중기·후기), 조리 방식, 식단 시작일, 식단 기간, 조리량, 재료 제외 목록, 맞춤 옵션</td><td>앱 사용 중 자동 저장</td></tr>
+      <tr><th>앱</th><th>패키지명</th><th>무엇을 하는 앱인가</th></tr>
+      <tr>
+        <td><strong>아기랑 이유식</strong></td>
+        <td><code>com.hwidong.babyfood</code></td>
+        <td>아이 월령에 맞춘 이유식 식단표·레시피를 짜고, 실제로 먹은 양을 기록하는 앱</td>
+      </tr>
+      <tr>
+        <td><strong>36.5°C — 한 해의 전시회</strong></td>
+        <td><code>com.hwidongna.exhibit365</code></td>
+        <td>고른 사진을 촬영일별로 묶어 한 해의 온라인 전시회로 꾸미는 앱</td>
+      </tr>
+    </table>
+    <p>이 방침은 위 두 앱과 <strong>앞으로 달료가 배포하는 앱</strong>에 함께 적용됩니다. 앱마다 기기에 저장하는 내용은 3장, 요청하는 권한은 7장에 앱별로 나누어 적었습니다. 새 앱이 여기에 없는 정보를 다루게 되면, 그 앱을 내보내기 전에 이 문서를 먼저 고칩니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>2. 모든 앱에 공통인 원칙</h2>
+    <ul>
+      <li>앱은 <strong>계정을 만들지 않고 로그인을 요구하지 않습니다.</strong> 아이디·비밀번호를 받지 않습니다.</li>
+      <li>앱이 스스로 기록을 <strong>서버로 보내는 코드가 없습니다.</strong> 클라우드·계정과 동기화하지 않습니다.</li>
+      <li><strong>광고 SDK, 분석 SDK, 크래시 수집 도구, 외부 라이브러리를 쓰지 않습니다.</strong> 글꼴과 그림도 앱 안에 넣어 두었습니다.</li>
+      <li>안드로이드 <strong>자동 백업을 꺼 두었습니다</strong>(<code>allowBackup=false</code>). 기기의 기록이 구글 드라이브 등 클라우드 백업으로 올라가지 않습니다.</li>
+      <li>이용자의 정보를 <strong>제3자에게 제공·판매·공유하지 않습니다.</strong> 제공할 정보 자체가 기기 밖에 없습니다.</li>
+      <li>쿠키나 추적 식별자를 만들지 않습니다.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>3. 앱이 기기에 저장하는 정보</h2>
+    <p>아래 정보는 모두 이용자가 화면에서 직접 입력하거나 고른 값, 또는 앱이 화면 표시를 위해 만든 값입니다. <strong>기기 안에만</strong> 저장됩니다.</p>
+
+    <h3>아기랑 이유식</h3>
+    <table>
+      <tr><th>항목</th><th>내용</th><th>저장 시점</th></tr>
+      <tr><td>아이 정보</td><td>아이 이름(별칭), 생년월일</td><td>이용자가 입력할 때 (이름은 비워 두어도 됩니다)</td></tr>
+      <tr><td>아기 사진</td><td>이용자가 고른 사진 한 장을 160×160으로 줄인 작은 그림</td><td>이용자가 ‘사진 넣기’를 누를 때 (선택)</td></tr>
+      <tr><td>식단 설정</td><td>이유식 시기(초기·중기·후기), 조리 방식, 식단 시작일, 기간, 조리량, 재료 제외 목록, 맞춤 옵션</td><td>앱 사용 중 자동 저장</td></tr>
       <tr><td>먹은 기록</td><td>날짜, 끼니, 실제로 먹은 양(g), 메모(변 상태·반응 등)</td><td>이용자가 기록할 때만</td></tr>
+      <tr><td>수정한 식단</td><td>날짜별로 다시 짠 식단과 재료 변경</td><td>이용자가 고칠 때만</td></tr>
       <tr><td>화면 설정</td><td>마지막으로 보던 탭, 한 번에 먹는 양 슬라이더 값</td><td>앱 사용 중 자동 저장</td></tr>
     </table>
-    <p>위 정보는 모두 이용자가 직접 입력하거나 앱이 화면 표시를 위해 만든 값이며, 이름·연락처·위치·사진·주소록·결제 정보 등은 수집하지 않습니다.</p>
-  </div>
+    <p>이름·연락처·위치·주소록·결제 정보는 받지 않습니다. 아기 사진은 선택 사항이며, 넣지 않아도 앱은 그대로 동작합니다.</p>
 
-  <div class="card">
-    <h2>2. 어디에, 어떻게 저장되는가</h2>
-    <ul>
-      <li>저장 위치는 안드로이드 앱 내부 저장소의 WebView <code>localStorage</code>(키 이름 <code>yunbin_babyfood_v2</code>)입니다.</li>
-      <li>이 저장소는 <strong>이 기기의 이 앱에서만</strong> 읽을 수 있습니다. 다른 앱이나 다른 기기에서는 보이지 않습니다.</li>
-      <li>앱에는 데이터를 밖으로 내보내는 네트워크 코드가 없습니다. 서버·클라우드·계정과 동기화하지 않습니다.</li>
-      <li>안드로이드 자동 백업을 꺼 두었습니다(<code>allowBackup=false</code>). 기록이 구글 드라이브 등 클라우드 백업으로 올라가지 않습니다.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>3. 기기 밖으로 나가는 경우</h2>
-    <p>앱이 스스로 기록을 전송하는 경우는 <strong>없습니다</strong>. 다음 두 가지는 이용자가 직접 누를 때만 일어납니다.</p>
-    <ul>
-      <li><strong>이메일 문의하기</strong> — 화면 아래의 문의 링크를 누르면 기기에 설치된 메일 앱의 작성 화면이 열립니다. 메일을 실제로 보내는 것은 이용자의 선택이며, 그때 메일 내용은 이용자가 쓰는 메일 서비스(예: Gmail)의 정책을 따릅니다. 앱이 미리 채우는 것은 받는 사람 주소(<a href="mailto:hwidongna@gmail.com">hwidongna@gmail.com</a>)와 제목, 문의 안내 문구뿐입니다.</li>
-      <li><strong>외부 링크</strong> — 앱 안에 외부 웹사이트 링크는 없습니다. 있더라도 누르면 기기의 브라우저로 열릴 뿐, 앱이 기록을 넘기지 않습니다.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>4. 앱 권한</h2>
+    <h3>36.5°C — 한 해의 전시회</h3>
     <table>
-      <tr><th>권한</th><th>용도</th></tr>
-      <tr><td><code>INTERNET</code></td><td>안드로이드 WebView 엔진이 요구하는 선언입니다. 앱은 이 권한으로 어떤 서버에도 접속하지 않으며, 화면은 기기 안의 파일만 불러옵니다.</td></tr>
+      <tr><th>항목</th><th>내용</th><th>저장 시점</th></tr>
+      <tr><td>고른 사진</td><td>이용자가 선택 화면에서 고른 사진의 축소본(가로 1280px JPEG)</td><td>사진을 고를 때</td></tr>
+      <tr><td>전시 구성</td><td>연도, 전시 제목·서문, 장면별 제목·캡션·날짜, 사진 배치</td><td>이용자가 꾸밀 때</td></tr>
+      <tr><td>이름 가리기</td><td>사진마다 이용자가 지정한 표시(별명·가림 처리)</td><td>지정할 때</td></tr>
+      <tr><td>관람 모드 설정</td><td>이름을 가린 채로 보는 설정을 켠 상태</td><td>켤 때</td></tr>
     </table>
-    <p>카메라, 마이크, 위치, 연락처, 사진·파일, 문자, 통화 기록, 결제 등 다른 권한은 요청하지 않습니다.</p>
+    <p>36.5°C는 사진첩 전체를 읽지 않습니다. 이용자가 선택 화면에서 <strong>직접 고른 사진만</strong> 앱으로 넘어오고, 그 사진의 축소본이 기기에 저장됩니다. 카메라·마이크·위치·연락처·문자·통화 기록·결제 정보는 받지 않습니다.</p>
   </div>
 
   <div class="card">
-    <h2>5. 제3자 제공·광고·분석</h2>
+    <h2>4. 어디에, 어떻게 저장되는가</h2>
+    <ul>
+      <li>저장 위치는 <strong>안드로이드 앱 내부 저장소</strong>의 WebView 저장 공간(localStorage)이고, 36.5°C의 사진은 같은 내부 저장소의 IndexedDB(전시 사진 보관함 <code>exhibit_365c_media</code>)에 들어갑니다.
+        <ul>
+          <li>아기랑 이유식: <code>yunbin_babyfood_v2</code> 하나에 설정·기록이 JSON으로 들어갑니다.</li>
+          <li>36.5°C: <code>yir_meta</code>, <code>yir_events</code>, <code>yir_rhythm</code>, <code>yir_aliases</code>, <code>yir_share_mode</code>에 전시 구성이 들어갑니다.</li>
+        </ul>
+      </li>
+      <li>이 저장소는 <strong>이 기기의 이 앱에서만</strong> 읽을 수 있습니다. 다른 앱이나 다른 기기에서는 보이지 않습니다.</li>
+      <li>두 앱 모두 데이터를 밖으로 내보내는 네트워크 코드가 없습니다.</li>
+      <li>아기랑 이유식의 홈 화면 위젯(<strong>오늘 이유식</strong>)은 앱이 기기 안에서 계산한 오늘의 한 끼를 위젯에 넘겨 표시할 뿐, 그 값도 기기 밖으로 나가지 않습니다. 위젯을 쓰기 위한 알림 권한은 요청하지 않습니다.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>5. 사진·파일 접근</h2>
+    <ul>
+      <li>두 앱 모두 <strong>사진첩·파일 접근 권한을 요청하지 않습니다</strong>(<code>READ_MEDIA_IMAGES</code> 등 없음).</li>
+      <li>이용자가 ‘사진 넣기’(아기랑 이유식), ‘사진 고르기’(36.5°C), ‘백업 가져오기’(아기랑 이유식)를 누르면 안드로이드의 <strong>시스템 파일 선택기</strong>가 열리고, 거기서 이용자가 직접 고른 파일만 앱이 읽습니다.</li>
+      <li>고른 사진은 앱 안에서 필요한 크기로 줄여 기기에 저장합니다. 사진첩의 원본은 건드리지 않고, 고르지 않은 다른 사진은 읽지 않습니다.</li>
+      <li>카메라로 찍는 기능은 없습니다. 사진은 기기 사진첩에서 고릅니다.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>6. 기기 밖으로 나가는 경우</h2>
+    <p>앱이 스스로 기록을 전송하는 경우는 <strong>없습니다</strong>. 다음은 모두 이용자가 직접 누를 때만 일어납니다.</p>
+    <ul>
+      <li><strong>이메일 문의 — 아기랑 이유식</strong> · 화면의 문의를 누르면 기기에 설치된 메일 앱의 작성 화면이 열립니다. 앱이 미리 채우는 것은 받는 사람 주소(<a href="mailto:hwidongna@gmail.com">hwidongna@gmail.com</a>)와 제목, 문의 안내 문구뿐이고, 메일을 실제로 보내는 것은 이용자의 선택입니다. 보낸 메일은 이용자가 쓰는 메일 서비스(예: Gmail)의 정책을 따릅니다.</li>
+      <li><strong>문의 주소 — 36.5°C</strong> · 화면에 개발자 이메일 주소가 글자로 적혀 있습니다. 눌러서 자동으로 열리지 않고, 이용자가 직접 복사해 자기 메일 앱에서 보냅니다.</li>
+      <li><strong>기록 내보내기 — 아기랑 이유식</strong> · ‘데이터 백업 → 내보내기’를 누르면 앱이 백업 파일(JSON) 하나를 만들고 안드로이드의 저장 위치 선택 화면이 열립니다. <strong>어디에 저장할지는 이용자가 고르며</strong>, 그 파일에는 입력한 기록과 아기 사진(넣은 경우)이 들어 있습니다. 파일을 만든 뒤의 관리는 이용자 몫이고, 다른 앱이나 클라우드로 옮기면 그 서비스의 정책을 따릅니다.</li>
+      <li><strong>전시 필름 저장·공유 — 36.5°C</strong> · ‘전시 필름 소장’을 누르면 앱이 만든 영상이 기기의 <strong>다운로드 폴더</strong>에 저장됩니다. 저장한 영상을 공유 시트로 다른 앱에 넘기는 것도 이용자가 직접 할 때만 일어나며, 앱이 대신 전송하지 않습니다.</li>
+      <li><strong>외부 링크</strong> · 두 앱 모두 앱 안에서 외부 웹사이트로 넘어가는 링크가 없습니다. 있더라도 누르면 기기의 브라우저로 열릴 뿐, 앱이 기록을 넘기지 않습니다.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>7. 앱 권한</h2>
+    <table>
+      <tr><th>권한</th><th>해당 앱</th><th>용도</th></tr>
+      <tr>
+        <td><code>INTERNET</code></td>
+        <td>아기랑 이유식 · 36.5°C</td>
+        <td>안드로이드 WebView 엔진이 요구하는 선언입니다. 앱은 이 권한으로 어떤 서버에도 접속하지 않으며, 화면은 기기 안의 파일만 불러옵니다.</td>
+      </tr>
+      <tr>
+        <td><code>WRITE_EXTERNAL_STORAGE</code><br />(Android 9 이하만)</td>
+        <td>36.5°C</td>
+        <td>전시 필름을 다운로드 폴더에 저장하기 위해서만 씁니다. Android 10 이상에서는 이 권한 없이 시스템 저장소(MediaStore)로 저장합니다.</td>
+      </tr>
+    </table>
+    <p>두 앱 모두 카메라, 마이크, 위치, 연락처, 사진·파일, 문자, 통화 기록, 결제, 알림 등 다른 권한은 요청하지 않습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>8. 제3자 제공·광고·분석</h2>
     <ul>
       <li>수집한 정보를 제3자에게 제공·판매·공유하지 않습니다. 제공할 정보 자체가 기기 밖에 없습니다.</li>
       <li>광고 SDK, 분석 SDK, 크래시 수집 도구, 외부 라이브러리를 사용하지 않습니다.</li>
@@ -137,49 +209,65 @@
   </div>
 
   <div class="card">
-    <h2>6. 보관 기간과 삭제 방법</h2>
+    <h2>9. 보관 기간과 삭제 방법</h2>
     <p>기록은 이용자가 지울 때까지 기기에 남습니다. 다음 방법으로 언제든 직접 삭제할 수 있습니다.</p>
+    <h3>아기랑 이유식</h3>
     <ul>
       <li><strong>먹은 기록만 지우기</strong> — ‘먹은 기록’ 탭의 <strong>전체 삭제</strong> 버튼</li>
+      <li><strong>아기 사진 지우기</strong> — 아이 정보 화면의 <strong>사진 삭제</strong> 버튼</li>
       <li><strong>앱 데이터 모두 지우기</strong> — 안드로이드 설정 → 앱 → 아기랑 이유식 → 저장공간 → 데이터 삭제</li>
       <li><strong>앱과 함께 지우기</strong> — 앱을 삭제하면 앱 내부 저장소의 기록도 함께 삭제됩니다.</li>
     </ul>
-    <p>개발자는 이용자의 기록을 보관하지 않으므로, 별도로 삭제를 요청할 대상이 없습니다. 다만 앱을 지우기 전에 필요한 기록은 화면을 캡처해 두시길 권합니다.</p>
+    <h3>36.5°C</h3>
+    <ul>
+      <li><strong>사진 한 장 바꾸기·지우기</strong> — 작품의 <strong>✏️ 수정</strong>에서 교체·삭제</li>
+      <li><strong>전시 데이터 모두 지우기</strong> — 화면의 <strong>↺ 초기화</strong></li>
+      <li><strong>앱과 함께 지우기</strong> — 앱을 삭제하면 전시 데이터와 사진도 함께 삭제됩니다.</li>
+      <li>다운로드 폴더에 저장한 <strong>전시 필름</strong>은 앱이 지우지 않습니다. 기기의 파일·갤러리에서 직접 지워 주세요.</li>
+    </ul>
+    <p>개발자는 이용자의 기록을 보관하지 않으므로, 별도로 삭제를 요청할 대상이 없습니다. 다만 앱을 지우거나 기기를 바꾸기 전에 필요한 기록은 내보내기(아기랑 이유식)나 화면 캡처로 미리 남겨 두시길 권합니다.</p>
   </div>
 
   <div class="card">
-    <h2>7. 아이의 정보에 대하여</h2>
-    <p>앱은 부모·보호자가 아이의 이유식 관리를 돕기 위한 도구입니다. 아이 이름(별칭)과 생년월일은 보호자가 직접 입력하며, 기기 안에서 월령(생후 일수)과 권장 시기를 계산하는 데에만 쓰입니다. 이 정보는 어디에도 전송되지 않고, 계정과 연결되지 않으며, 광고나 프로파일링에 사용되지 않습니다. 아이 이름은 비워 두거나 별칭으로 적어도 됩니다.</p>
+    <h2>10. 아이의 정보에 대하여</h2>
+    <p>두 앱 모두 부모·보호자가 아이의 순간을 남기고 이유식을 관리하도록 돕는 도구입니다. 아이 이름(별칭)·생년월일·사진은 보호자가 직접 넣으며, 기기 안에서 월령(생후 일수) 계산과 화면 표시에만 쓰입니다. 이 정보는 어디에도 전송되지 않고, 계정과 연결되지 않으며, 광고나 프로파일링에 사용되지 않습니다. 아이 이름은 비워 두거나 별칭으로 적어도 됩니다. 아이가 직접 쓰는 앱이 아니며, 만 14세 미만 아동의 개인정보를 개발자가 수집하지 않습니다.</p>
   </div>
 
   <div class="card">
-    <h2>8. 의료 정보에 관한 안내</h2>
-    <p>앱이 보여 주는 식단표·섭취량·레시피·기준은 일반적인 이유식 안내를 정리한 참고 자료이며, 의학적 진단이나 처방이 아닙니다. 알레르기·질환·성장 문제가 걱정될 때는 소아과 전문의와 상담해 주세요. 앱은 응급 상황을 감지하거나 알려 주지 않습니다.</p>
+    <h2>11. 의료 정보에 관한 안내 (아기랑 이유식)</h2>
+    <p>아기랑 이유식이 보여 주는 식단표·섭취량·레시피·기준은 일반적인 이유식 안내를 정리한 참고 자료이며, 의학적 진단이나 처방이 아닙니다. 알레르기·질환·성장 문제가 걱정될 때는 소아과 전문의와 상담해 주세요. 앱은 응급 상황을 감지하거나 알려 주지 않습니다.</p>
   </div>
 
   <div class="card">
-    <h2>9. 문의</h2>
+    <h2>12. 문의</h2>
     <p>개인정보 처리에 관한 문의, 오류 제보, 개선 요청은 아래로 보내 주세요.</p>
     <ul>
       <li>이메일: <a href="mailto:hwidongna@gmail.com">hwidongna@gmail.com</a></li>
-      <li>개발자: 나휘동</li>
+      <li>개발자: 달료 (나휘동)</li>
     </ul>
   </div>
 
   <div class="card">
-    <h2>10. 방침의 변경</h2>
+    <h2>13. 방침의 변경</h2>
     <p>앱 기능이나 관련 법령이 바뀌어 이 방침을 고칠 때에는 새 시행일과 함께 앱 업데이트 또는 이 문서를 통해 알립니다. 기록을 새로 수집하거나 전송하는 방향의 변경이 있으면, 그 전에 이용자의 동의를 받습니다.</p>
-    <p>이전 방침은 없습니다. 이 문서가 첫 방침입니다.</p>
+    <p><strong>이전 문서</strong> — 2026년 12월 5일에 시행한 ‘아기랑 이유식 개인정보처리방침’(아기랑 이유식 전용). 2026년 12월 10일, 36.5°C와 앞으로 배포할 앱까지 함께 적용되도록 이 문서로 개정했습니다. 내용은 앱별 항목을 나누어 적는 방식으로 바뀌었고, 수집·전송하는 정보는 늘지 않았습니다.</p>
   </div>
 
   <hr />
 
   <div class="en">
     <h2>English summary</h2>
-    <p><strong>Baby Food (아기랑 이유식)</strong> is an offline Android app. It has no server, no account, no ads, and no analytics. Everything you enter — your child's nickname and birth date, meal-plan settings, and feeding logs — is stored only in the app's local storage on your device. The app does not transmit this data anywhere. The only permission declared is INTERNET, which the Android WebView engine requires; the app makes no network requests. Tapping the contact link opens your own email app with the developer's address pre-filled, and nothing is sent until you choose to send it. You can delete all records in the app (Log tab → Delete all) or by clearing the app's data / uninstalling it. The app provides general feeding guidance, not medical advice. Contact: hwidongna@gmail.com.</p>
+    <p><strong>This policy covers every Android app published by 달료 (Hwidong Na)</strong>, including <strong>Baby Food (아기랑 이유식, <code>com.hwidong.babyfood</code>)</strong> and <strong>36.5°C — A Year in Exhibition (<code>com.hwidongna.exhibit365</code>)</strong>.</p>
+    <p>The apps are offline. There is no server, no account, no ads, no analytics and no third-party SDK. Everything you enter or pick is stored only in the app's private storage on your device and is never transmitted to the developer or anyone else:</p>
+    <ul>
+      <li><em>Baby Food</em>: your child's nickname and birth date, an optional small (160×160) profile photo you choose, meal-plan settings, edited plans, and feeding logs.</li>
+      <li><em>36.5°C</em>: the photos you select (kept as 1280px-wide JPEG copies), exhibition title and preface, scene captions and dates, the name-hiding choices you set, and viewer-mode state.</li>
+    </ul>
+    <p>Neither app requests photo, file, camera or notification permission. When you tap to add a photo or import a backup, the Android system file picker opens and only the files you pick are read; the originals are left untouched. Declared permissions are <code>INTERNET</code> (required by the Android WebView engine; the apps make no network requests) and, for 36.5°C only, <code>WRITE_EXTERNAL_STORAGE</code> limited to Android 9 and below so the exhibition film can be written to the Downloads folder. Automatic Android backup is disabled.</p>
+    <p>Data leaves the device only when you choose to act: tapping the contact link (Baby Food opens your own email app with the developer's address pre-filled), exporting a Baby Food backup JSON and choosing where to save it, or saving and then sharing a 36.5°C exhibition film. You can delete everything in the app (Baby Food: delete all logs, delete the photo, or clear app data; 36.5°C: ↺ reset) or by uninstalling the app. Films saved to Downloads are not removed by the app. The apps provide general guidance, not medical advice. Contact: hwidongna@gmail.com.</p>
   </div>
 
-  <footer>아기랑 이유식 · 개인정보처리방침 v1.0 · 시행 2026-12-05 · 모바일 표기 수정 2026-12-07</footer>
+  <footer>달료 · 개인정보처리방침 v2.0 (모든 앱 공용) · 시행 2026-12-10 · 이전 v1.0(아기랑 이유식 전용) 2026-12-05</footer>
 </div>
 </body>
 </html>
